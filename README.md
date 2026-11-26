@@ -1,3 +1,5 @@
-# QTTBVT-VDHT.1.01
+# QLTB Viet Duc QR — QTTBVT-VDHT.1.02
 
-Bản build tĩnh: https://qltbvdht.online4you.vn/ . Chỉnh sửa QR, ngày/năm, quản trị phòng và thông báo trong cùng phiên bản. Mã nguồn và dữ liệu nội bộ ở kho private. Thông báo thư viện: THIRD_PARTY_NOTICES.txt; fonts/LICENSE-DejaVu.txt.
+Bản build tĩnh phục vụ https://qltbvdht.online4you.vn/ . Mã nguồn nội bộ nằm trong kho quan-ly-thiet-bi-qr; dữ liệu thiết bị được bảo vệ trong Supabase.
+
+Phiên bản 1.02 mở rộng in tem QR: A4/A5/A6, cuộn nhiệt, bốn vị trí chữ, kích thước QR, viền và số bản từng thiết bị. Thông tin nguồn build tại version.json.
